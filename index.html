@@ -154,7 +154,7 @@ audio{width:100%;margin-top:8px}
 .vp select{display:block;width:100%;margin-top:4px;padding:8px;border-radius:12px;border:2px solid var(--line);background:var(--bot);color:var(--ink);font:inherit}
 .conf{position:relative;height:0;overflow:visible}
 .conf i{position:absolute;top:-6px;width:8px;height:14px;border-radius:2px;opacity:.9;animation:fall 3s ease-in infinite}
-@keyframes fall{0%{transform:translateY(-10px) rotate(0)}100%{transform:translateY(280px) rotate(360deg);opacity:0}}
+@keyframes fall{0%{transform:translateY(-10px) rotate(0)}100%{transform:translateY(280px);opacity:0}}
 .certc{border:3px double var(--acc);border-radius:18px;padding:14px;margin:12px auto;max-width:340px;text-align:center}
 .certc b{display:block}.certc span{display:block;font-size:1.4rem;font-weight:800;color:var(--acc)}
 .res h3{margin:6px 0;font-size:1.4rem}
@@ -246,7 +246,7 @@ footer bdi{font-family:"HimmelBrand",Georgia,"Times New Roman",serif;font-weight
 .itb p{margin:6px 0}
 .il{opacity:0;-webkit-animation:rise .6s ease forwards;animation:rise .6s ease forwards}
 
-.gl{font-style:normal;font-weight:500;font-size:.85em;color:var(--ink2);font-family:inherit;unicode-bidi:isolate;white-space:nowrap}
+.gl{font-style:normal;display:inline;font-weight:500;font-size:.85em;color:var(--ink2);font-family:inherit;unicode-bidi:isolate;white-space:nowrap}
 .topb{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:4px 0 6px;flex-wrap:wrap}
 .hi2{margin:0;font-weight:700;font-size:1.05rem}
 .chips{display:flex;gap:8px}
@@ -256,6 +256,36 @@ footer bdi{font-family:"HimmelBrand",Georgia,"Times New Roman",serif;font-weight
 .wt{font-family:"HimmelBrand",Georgia,serif;font-size:2.1rem;margin:6px 0 0}
 .wl .icl.wc1{position:static;margin:0;width:190px;-webkit-transform:none;transform:none}.wc1{animation:wfl 3.2s ease-in-out infinite}@keyframes wfl{50%{transform:translateY(-10px)}}
 #bnav button{flex:1}
+.nmwrap{display:flex;flex-direction:column;align-items:center;gap:0;padding-top:14px}
+.nmcl{animation:wfl 3.2s ease-in-out infinite;margin-bottom:-18px;position:relative;z-index:2}
+.nmcard{width:100%;max-width:360px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px 18px 18px;text-align:center;box-shadow:0 8px 28px rgba(30,80,160,.14)}
+.nmq{margin:0 0 14px;font-size:1.25rem;font-weight:800;color:var(--ink)}
+.nmq .gl2{font-weight:600;font-size:1rem;color:var(--ink2)}
+.nmcard input{width:100%;box-sizing:border-box;border:2px solid var(--line);border-radius:14px;padding:13px 14px;font:inherit;font-size:1.05rem;text-align:center;background:var(--bg,#fff);color:var(--ink);margin-bottom:12px;outline:none}
+.nmcard input:focus{border-color:var(--acc)}
+.cn.dp svg path{fill:#d6ebff;stroke:#5aa9ff}
+bdi.gl{margin-inline-start:.3em}
+#bnav .gl{display:block;margin:0;font-size:.72em;font-weight:500}
+h2 .gl{display:block;margin:2px 0 0;font-size:.5em;font-weight:600}
+.tile b .gl{font-size:.8em}
+#snow{position:fixed;left:0;top:0;width:100%;height:100%;pointer-events:none;z-index:30;overflow:hidden}
+#snow i{position:absolute;top:-24px;border-radius:50%;background:radial-gradient(circle,#fff 0,rgba(255,255,255,.95) 45%,rgba(255,255,255,0) 100%);-webkit-animation:snowf linear infinite;animation:snowf linear infinite}
+@-webkit-keyframes snowf{to{-webkit-transform:translate(var(--dr,0),108vh);transform:translate(var(--dr,0),108vh)}}
+@keyframes snowf{to{transform:translate(var(--dr,0),108vh)}}
+.ht{position:relative;display:inline-block}
+.snowy .ht::after{content:attr(data-t);position:absolute;left:0;top:0;white-space:nowrap;background:none;-webkit-background-clip:border-box;background-clip:border-box;pointer-events:none;color:#fff;-webkit-text-fill-color:#fff;-webkit-mask-image:linear-gradient(#000,#000),radial-gradient(circle at 50% 0,#000 62%,transparent 64%),radial-gradient(circle at 50% 0,#000 60%,transparent 62%);mask-image:linear-gradient(#000,#000),radial-gradient(circle at 50% 0,#000 62%,transparent 64%),radial-gradient(circle at 50% 0,#000 60%,transparent 62%);-webkit-mask-size:100% 24%,11px 16%,17px 24%;mask-size:100% 24%,11px 16%,17px 24%;-webkit-mask-position:0 0,0 24%,4px 24%;mask-position:0 0,0 24%,4px 24%;-webkit-mask-repeat:no-repeat,repeat-x,repeat-x;mask-repeat:no-repeat,repeat-x,repeat-x;}
+.snowy .ht::before{content:attr(data-t);position:absolute;left:0;top:0;white-space:nowrap;background:none;-webkit-background-clip:border-box;background-clip:border-box;pointer-events:none;color:#7fb2ec;-webkit-text-fill-color:#7fb2ec;top:2px;-webkit-mask-image:linear-gradient(#000,#000),radial-gradient(circle at 50% 0,#000 62%,transparent 64%),radial-gradient(circle at 50% 0,#000 60%,transparent 62%);mask-image:linear-gradient(#000,#000),radial-gradient(circle at 50% 0,#000 62%,transparent 64%),radial-gradient(circle at 50% 0,#000 60%,transparent 62%);-webkit-mask-size:100% 24%,11px 16%,17px 24%;mask-size:100% 24%,11px 16%,17px 24%;-webkit-mask-position:0 0,0 24%,4px 24%;mask-position:0 0,0 24%,4px 24%;-webkit-mask-repeat:no-repeat,repeat-x,repeat-x;mask-repeat:no-repeat,repeat-x,repeat-x;}
+.mwrap{display:flex;align-items:center;gap:6px;margin:6px 0 4px}
+.mcl{flex:none;width:112px;animation:wfl 3.6s ease-in-out infinite}
+.mcl svg{width:100%;height:auto;display:block}
+.mbub{position:relative;flex:1;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:11px 14px;font-weight:700;font-size:.98rem;line-height:1.4;color:var(--ink);box-shadow:0 4px 14px rgba(30,80,160,.1)}
+.mtail{position:absolute;left:-7px;top:50%;margin-top:-7px;width:12px;height:12px;background:var(--card);border-left:1px solid var(--line);border-bottom:1px solid var(--line);transform:rotate(45deg);-webkit-transform:rotate(45deg)}
+h2,h3{font-family:"HimmelBrand",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-weight:800;letter-spacing:.01em}
+.hi2,.nmq,.mbub{font-family:"HimmelBrand",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.hero h1,:root[data-theme="dark"] .hero h1{background:none !important;-webkit-background-clip:border-box !important;background-clip:border-box !important;-webkit-text-fill-color:currentColor !important;color:#1c4f9a;text-shadow:0 3px 0 rgba(255,255,255,.45);-webkit-filter:none !important;filter:none !important}
+:root[data-theme="dark"] .hero h1{color:#eaf4ff;text-shadow:0 3px 0 rgba(0,0,0,.4)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .hero h1{color:#eaf4ff;text-shadow:0 3px 0 rgba(0,0,0,.4)}}
+.hero h1 .ht{color:inherit;-webkit-text-fill-color:currentColor}
 </style>
 </head>
 <body>
@@ -263,12 +293,12 @@ footer bdi{font-family:"HimmelBrand",Georgia,"Times New Roman",serif;font-weight
   <span class="cloud c1"><svg viewBox="0 0 160 100" aria-hidden="true"><path d="M36 88a24 24 0 0 1 4-47 32 32 0 0 1 60-6 26 26 0 0 1 12 53z"/></svg></span><span class="cloud c2"><svg viewBox="0 0 160 100" aria-hidden="true"><path d="M36 88a24 24 0 0 1 4-47 32 32 0 0 1 60-6 26 26 0 0 1 12 53z"/></svg></span><span class="cloud c3"><svg viewBox="0 0 160 100" aria-hidden="true"><path d="M36 88a24 24 0 0 1 4-47 32 32 0 0 1 60-6 26 26 0 0 1 12 53z"/></svg></span>
   
   <div class="tools"><button class="ib" id="tg" aria-label="Theme" onclick="toggleTheme()">🌗</button></div>
-  <h1>Himmel</h1>
+  <h1><span class="ht" data-t="Himmel">Himmel</span></h1>
   <p>Deutsch A1 · المستوى الأول</p>
 <svg class="hills" viewBox="0 0 400 46" preserveAspectRatio="none" aria-hidden="true"><path d="M0 46V26C60 8 120 8 190 24S320 40 400 14V46z" opacity=".28"/><path d="M0 46V34C70 20 140 24 210 34S330 40 400 28V46z" opacity=".5"/></svg>
 </header>
 <main id="app"><p class="hint">Lädt… <noscript>JavaScript ist aus · جافا سكربت موقوف بالمتصفح</noscript></p></main>
-<footer>جميع الحقوق محفوظة <bdi dir="ltr">fatimah abdulkadhim</bdi></footer>
+<footer><bdi dir="ltr">©</bdi> جميع الحقوق محفوظة <bdi dir="ltr">fatimah abdulkadhim</bdi></footer>
 <nav id="bnav" aria-label="Navigation"><button id="n0" class="on" onclick="goNav(0)"><svg class="ni" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v9.5a1 1 0 0 0 1 1H10v-6h4v6h3.5a1 1 0 0 0 1-1V10"/></svg>Start</button><button id="n2" onclick="goNav(2)"><svg class="ni" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/></svg>Üben</button><button id="n3" onclick="goNav(3)"><svg class="ni" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-4 3.8-6 7.5-6s6.7 2 7.5 6"/></svg>Ich</button></nav>
 <script>window.onerror=function(m,s,l){var a=document.getElementById("app");if(a)a.innerHTML='<p style="padding:12px;border:2px solid #d4533b;border-radius:16px">Fehler · خطأ: '+String(m).replace(/</g,"&lt;")+' (Zeile '+l+')</p>'};</script>
 <script>setTimeout(function(){var a=document.getElementById("app");if(a&&!window.__ok&&a.textContent.indexOf("Fehler")<0){a.innerHTML='<p style="padding:12px;border:2px solid #d4533b;border-radius:16px">Die App konnte nicht starten. Bitte direkt in Safari öffnen und JavaScript prüfen. <span dir="rtl">التطبيق ما اشتغل. افتح الرابط مباشرة في Safari وتأكد من تفعيل JavaScript.</span><br><small>'+navigator.userAgent+'</small></p>'}},2500);</script>
@@ -2054,10 +2084,12 @@ function roadMap() {
     var st = 'style="left:' + n.x + '%;top:' + n.y + 'px"';
     if (n.ty === "l") {
       var t = T[n.i],
-        done = (S.best || {})[n.i] >= 8;
-      h += '<button class="cn' + (done ? " dn" : "") + (n.i === cur ? " cu" : "") + '" ' + st + ' onclick="gate(\'topic\',[' + n.i + ',\'w\'])" aria-label="' + esc(t.tp || t.t) + '">' + CSVG + '<span class="cnt">' + (done ? "\u2713" : n.i + 1) + '</span><span class="cl">' + (t.tp || t.t) + '</span>' + (n.i === cur ? "<span class=\"pin\">\uD83C\uDF88</span>" : "") + '</button>';
+        mm3 = Math.floor(n.i / 3),
+        gold = S.fin >= 60 || (mm3 < 7 ? (S.mt || {})[mm3] >= 6 : false),
+        done = gold || (S.best || {})[n.i] >= 8;
+      h += '<button class="cn' + (gold ? " dn" : done ? " dp" : "") + (n.i === cur ? " cu" : "") + '" ' + st + ' onclick="gate(\'topic\',[' + n.i + ',\'w\'])" aria-label="' + esc(t.tp || t.t) + '">' + CSVG + '<span class="cnt">' + (done ? "\u2713" : n.i + 1) + '</span><span class="cl">' + (t.tp || t.t) + '</span>' + (n.i === cur ? "<span class=\"pin\">\uD83C\uDF88</span>" : "") + '</button>';
     } else if (n.ty === "t") {
-      var dn = (S.mt || {})[n.m] >= 6;
+      var dn = S.fin >= 60 || (S.mt || {})[n.m] >= 6;
       h += '<button class="cn ts' + (dn ? " dn" : "") + '" ' + st + ' onclick="gate(\'modTest\',[' + n.m + '])" aria-label="Wiederholung">' + CSVG + '<span class="cnt">' + (dn ? "\u2713" : "\uD83D\uDCDD") + '</span><span class="cl">Wiederholung</span></button>';
     } else {
       var df = S.fin >= 60;
@@ -2221,12 +2253,13 @@ function jingleShort() {
 }
 function welcomeScreen() {
   document.body.className = "noname";
-  app.innerHTML = '<div class="intro" id="intro"><div class="icl" id="icl">' + CLOUD(230) + "</div><div class=\"iform\" id=\"iform\"><div class=\"bub big\">Wie hei\xDFt du?<br><span dir=\"rtl\">\u0645\u0627 \u0627\u0633\u0645\u0643\u061F</span></div><div class=\"nm\"><input id=\"nm\" maxlength=\"30\" placeholder=\"Name\" aria-label=\"Name\" onkeydown=\"if(event.key==='Enter')setName()\"><button class=\"go\" style=\"margin:0\" onclick=\"setName()\">Los!</button></div></div><div class=\"itext\" id=\"itext\"></div></div>";
-  var ic = document.getElementById("icl"),
-    it = document.getElementById("intro"),
-    dx = Math.max(0, it.offsetWidth / 2 - 52);
-  ic.style.webkitTransform = ic.style.transform = "translate(" + -dx + "px,0) scale(.36)";
+  app.innerHTML = '<div class="nmwrap"><div class="nmcl">' + CLOUD(200) + '</div><div class="nmcard"><p class="nmq">Wie hei\xDFt du? <bdi dir="rtl" class="gl2">(\u0645\u0627 \u0627\u0633\u0645\u0643\u061F)</bdi></p><input id="nm" maxlength="30" placeholder="Name" aria-label="Name" autocomplete="off" onkeydown="if(event.key===\'Enter\')setName()"><button class="go wide2" onclick="setName()">Los!</button></div></div>';
   window.scrollTo(0, 0);
+  setTimeout(function () {
+    try {
+      document.getElementById("nm").focus();
+    } catch (e) {}
+  }, 300);
 }
 function setName() {
   var v = (($("#nm") || {}).value || "").trim();
@@ -2309,7 +2342,11 @@ window.roadMap = function roadMapP() {
   setNav(0);
   var hd = '<div class="topb"><p class="hi2">' + greetText() + ', ' + esc(S.name) + '! \uD83D\uDC4B</p><div class="chips"><button class="chip" onclick="goNav(3)" aria-label="Tage"><span>\uD83D\uDD25</span><b>' + curStreak() + '</b><small>Tage</small></button><button class="chip" onclick="goNav(3)" aria-label="Punkte"><span>\u2B50</span><b>' + (S.xp || 0) + '</b><small>Punkte</small></button></div></div>';
   var h2 = app.querySelector("h2");
-  if (h2) h2.outerHTML = hd + '<h2>Dein Weg</h2>';
+  var QS = ["Jeden Tag ein kleiner Schritt \u2013 so lernst du Deutsch!", "Du schaffst das, ich glaube an dich!", "Fehler sind erlaubt \u2013 so lernt man.", "Heute ein Wort mehr als gestern!", "Mit Mut und Freude geht alles leichter.", "Jede Lektion bringt dich n\xE4her an dein Ziel.", "Weiter so, du machst das toll!", "Deutsch lernen ist wie Wolken fliegen \u2013 leicht und frei."];
+  var qd = new Date(),
+    qi = (qd.getFullYear() * 366 + qd.getMonth() * 31 + qd.getDate()) % QS.length;
+  var mb = '<div class="mwrap"><div class="mcl">' + CLOUD(112) + '</div><div class="mbub"><span class="mtail"></span>' + QS[qi] + '</div></div>';
+  if (h2) h2.outerHTML = hd + mb + '<h2>Dein Weg</h2>';
   window.scrollTo(0, 0);
   var el = document.querySelector(".cn.cu");
   if (el && el.scrollIntoView) setTimeout(function () {
@@ -2323,20 +2360,8 @@ function welcomeStart() {
   document.body.className = "noname";
   app.innerHTML = '<div class="intro wl" id="intro"><div class="icl wc1">' + CLOUD(190) + '</div><h2 class="wt">Willkommen in Himmel</h2><p class="ar" dir="rtl">\u0623\u0647\u0644\u0627\u064B \u0628\u0643 \u0641\u064A Himmel</p><button class="go wide2" id="wbtn" onclick="welcomeNext()">Weiter<br><small dir="rtl">\u0627\u0644\u062A\u0627\u0644\u064A</small></button></div>';
   window.scrollTo(0, 0);
-  try {
-    if (!WJ) {
-      WJ = 1;
-      jingle();
-    }
-  } catch (e) {}
 }
 function welcomeNext() {
-  try {
-    if (!WJ || (ac() && ac().state !== "running")) {
-      WJ = 1;
-      jingle();
-    }
-  } catch (e) {}
   welcomeScreen();
 }
 window.setName = function setNameP() {
@@ -2375,6 +2400,7 @@ var GLD = {};
   });
 })();
 function gloss(txt) {
+  return txt;
   var used = {};
   return txt.replace(/[A-Za-z\xC4\xD6\xDC\xE4\xF6\xFC\xDF]+/g, function (m) {
     var a = GLD[m];
@@ -2384,10 +2410,143 @@ function gloss(txt) {
   });
 }
 
+var _me0 = meScreen;
+window.meScreen = function meScreenP() {
+  _me0();
+  app.insertAdjacentHTML("beforeend", '<div style="text-align:center;margin:18px 0 8px"><button class="lk" onclick="changeName()">\u270F\uFE0F Name \xE4ndern <span dir="rtl">(\u062A\u063A\u064A\u064A\u0631 \u0627\u0644\u0627\u0633\u0645)</span></button></div>');
+};
+function changeName() {
+  S.name = "";
+  save();
+  welcomeScreen();
+}
+
+var ARD = {"Zurück":"رجوع","Zur\u00fcck":"رجوع","Weiter":"استمرار","Los!":"هيا","Ja, los!":"نعم، هيا","Los geht’s!":"هيا بنا","Noch nicht":"ليس بعد","Name ändern":"تغيير الاسم","Start":"البداية","Üben":"تدريب","Ich":"أنا","Dein Weg":"طريقك","Abschlusstest A1":"الاختبار النهائي","Fehlerheft":"دفتر الأخطاء","Prüfungs-Simulation A1":"محاكاة الامتحان","Schreiben: E-Mail":"كتابة الإيميل","Shadowing":"التقليد الصوتي","Abzeichen":"الأوسمة","Wörter":"الكلمات","Sätze":"الجمل","Regel":"القاعدة","Quiz":"اختبار","Test":"اختبار","Übung":"تمرين","Lesen":"القراءة","Hören":"الاستماع","Schreiben":"الكتابة","Sprechen":"التحدث","Prüfen":"تحقق","Zeigen":"إظهار","Richtig":"صحيح","Falsch":"خطأ","Aufgabe":"المهمة","Neue Aufgabe":"مهمة جديدة","Zur Aufgabe":"إلى المهمة","Nächste Karte":"البطاقة التالية","Phrasen":"عبارات","Methode":"الطريقة","Aufbau":"البناء","Teil 1: Vorstellen":"الجزء 1: التعريف","Teil 2: Fragen":"الجزء 2: أسئلة","Teil 3: Bitten":"الجزء 3: طلبات","Anhören (2×)":"استمع (مرتين)","Beispiel":"مثال","Vorname":"الاسم الأول","Familienname":"اسم العائلة","Alter":"العمر","Land":"البلد","Wohnort":"مكان السكن","Beruf":"المهنة","Dein Name":"اسمك","Grund der E-Mail":"سبب الإيميل","Eine Frage oder Bitte":"سؤال أو طلب","Tag und Uhrzeit":"اليوم والساعة","Anrede: du oder Sie?":"صيغة المخاطبة","Schluss passt zur Anrede":"الخاتمة","E-Mail":"إيميل","Wiederholung":"مراجعة","Tage":"أيام","Punkte":"نقاط"};
+(function () {
+  T.forEach(function (t) {
+    if (t.tp && t.ar) ARD[t.tp] = t.ar;
+  });
+  var SEL = "button:not(.opt):not(.cn):not(.lt):not(.ib):not(.chip):not(.nvb), h2, .sec b, label, .lk, .back";
+  var busy = 0,
+    pend = 0;
+  function key(t) {
+    return t.replace(/^[^A-Za-z\xC4\xD6\xDC\xE4\xF6\xFC\xDF]+/, "").replace(/\s+/g, " ").trim();
+  }
+  function run() {
+    pend = 0;
+    return;
+    if (busy) return;
+    busy = 1;
+    try {
+      var els = document.querySelectorAll(SEL);
+      for (var i = 0; i < els.length; i++) {
+        var e = els[i];
+        if (e.getAttribute("data-ar") || e.querySelector(".gl,.ar")) continue;
+        var ns = e.nextElementSibling;
+        if (ns && /(^| )ar( |$)/.test(ns.className || "")) continue;
+        var kids = e.childNodes,
+          tn = null;
+        for (var j = 0; j < kids.length; j++) if (kids[j].nodeType === 3 && /[A-Za-z\xC4\xD6\xDC\xE4\xF6\xFC\xDF]{3}/.test(kids[j].nodeValue)) {
+          tn = kids[j];
+          break;
+        }
+        if (!tn) continue;
+        var k = key(tn.nodeValue),
+          k2 = k.replace(/[!?:]+$/, ""),
+          m = k.match(/^Modul (\d+): Wiederholung$/),
+          ar = ARD[k] || ARD[k2] || m && "مراجعة الموديول " + m[1];
+        if (!ar) {
+          var mm = k.match(/^(\d+) (Tage|Punkte)$/);
+          if (mm) ar = ARD[mm[2]];
+        }
+        if (!ar) continue;
+        e.setAttribute("data-ar", "1");
+        var sp = document.createElement("bdi");
+        sp.className = "gl";
+        sp.setAttribute("dir", "rtl");
+        sp.textContent = "(" + ar + ")";
+        if (tn.nextSibling) e.insertBefore(sp, tn.nextSibling);else e.appendChild(sp);
+      }
+    } catch (x) {}
+    busy = 0;
+  }
+  function sched() {
+    if (pend) return;
+    pend = 1;
+    (window.requestAnimationFrame || setTimeout)(run);
+  }
+  try {
+    new MutationObserver(function () {
+      if (!busy) sched();
+    }).observe(document.body, {
+      childList: true,
+      subtree: true
+    });
+  } catch (x) {}
+  run();
+})();
+
+
+(function () {
+  var d = new Date(),
+    mo = d.getMonth(),
+    dy = d.getDate();
+  var season = mo === 11 || mo === 0 && dy <= 6;
+  try {
+    if (!season || window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    document.documentElement.className += " snowy";
+    var box = document.createElement("div");
+    box.id = "snow";
+    box.setAttribute("aria-hidden", "true");
+    var h = "";
+    for (var i = 0; i < 32; i++) {
+      var sz = 5 + Math.round(Math.random() * 8),
+        x = Math.round(Math.random() * 100),
+        dur = 9 + Math.round(Math.random() * 10),
+        dl = -Math.round(Math.random() * 18),
+        dr = Math.round(Math.random() * 60) - 30;
+      h += '<i style="left:' + x + '%;width:' + sz + 'px;height:' + sz + 'px;opacity:' + (0.55 + Math.random() * .4).toFixed(2) + ';-webkit-animation-duration:' + dur + 's;animation-duration:' + dur + 's;-webkit-animation-delay:' + dl + 's;animation-delay:' + dl + 's;--dr:' + dr + 'px"></i>';
+    }
+    box.innerHTML = h;
+    document.body.appendChild(box);
+  } catch (e) {}
+})();
+
+var OPENED = 0;
+function playOpen() {
+  if (OPENED) return;
+  OPENED = 1;
+  try {
+    jingle();
+  } catch (e) {}
+}
+function openMusic() {
+  try {
+    var a = ac();
+    setTimeout(function () {
+      if (!OPENED && a && a.state === "running") playOpen();
+    }, 200);
+  } catch (e) {}
+  function once() {
+    ["touchend", "click", "keydown", "pointerup"].forEach(function (ev) {
+      document.removeEventListener(ev, once, true);
+    });
+    if (!OPENED) {
+      try {
+        ac();
+      } catch (e) {}
+      setTimeout(playOpen, 60);
+    }
+  }
+  ["touchend", "click", "keydown", "pointerup"].forEach(function (ev) {
+    document.addEventListener(ev, once, true);
+  });
+}
 S.mute = 0;
 window.abc = function abcX() {
   goNav(2);
 };
+openMusic();
 home();
 window.__ok = 1;
 </script>
